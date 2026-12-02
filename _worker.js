@@ -721,7 +721,26 @@ function isFastenerContent(item = {}) {
 
 /* ---------- Built-in articles (trilingual) ---------- */
 
+const DAILY_ARTICLE_2026_12_02 = {
+  slug: "b2b-landing-page-preflight-checklist",
+  title: "A B2B Landing Page Preflight Checklist for Campaign Launches",
+  excerpt: "Run five checks before sending traffic to a B2B landing page: message match, credible proof, a working inquiry flow, reliable tracking, and clear ownership.",
+  category: "B2B Growth Operations",
+  published_at: dayStamp("2026-12-02"),
+  updated_at: dayStamp("2026-12-02"),
+  body: [
+    "A landing page preflight is a short, repeatable test of the journey from campaign click to sales follow-up. Its purpose is to catch preventable failures before paid or organic traffic reaches the page. A successful check ends with a test inquiry in the right queue, not just a page that looks good.",
+    "1. Check message match. Open the actual campaign link on a phone and compare its promise with the page heading and first call to action. If a short video offers a migration assessment, the page should explain what that assessment covers, who it is for, and what happens after a request. A generic contact page leaves the visitor to make those connections.",
+    "2. Put proof next to the claim. If the page promises a simpler approval process, show a sample approval workflow or describe a real project with permission. Separate what the example demonstrates from what you expect a future customer to achieve. If you cannot substantiate a numerical claim, remove it.",
+    "3. Complete the inquiry as a visitor. Submit a clearly marked test from a mobile browser, then deliberately trigger a validation error. Check that the form preserves what you entered, the confirmation explains what happens next, and the notification reaches the person responsible for replying. For a booking flow, check the displayed time zone and confirmation email.",
+    "4. Verify what the numbers mean. Count a confirmed submission separately from a button click, and record whether the resulting inquiry meets a stated qualification rule. For example, the rule might require a project type you serve and a usable reply address. Where consent permits attribution, check that the source survives the handoff to the sales record. Keep personal information out of tracking URLs.",
+    "5. Assign a launch owner and a stop rule. Name who checks inquiries, who can pause the campaign, and what counts as a launch blocker. A broken form or a silent routing failure should stop rollout. After launch, use the first real inquiries to see whether people understood the offer; do not treat a handful of visits as proof of conversion performance.",
+    "Keep a one-page record with the campaign URL, device tested, time of the test, expected result, actual result, and owner. Run the same check whenever the offer, form, or sales routing changes. That makes it easier to tell whether weak results reflect the offer or a broken handoff.",
+  ].join("\n\n"),
+};
+
 const SITE_ARTICLES = [
+  DAILY_ARTICLE_2026_12_02,
   {
     slug: "corporate-website-checklist",
     published_at: dayStamp("2026-11-19"),
@@ -4325,6 +4344,7 @@ const SHOP = {
 };
 
 const MEDIA_ARTICLES = [
+  DAILY_ARTICLE_2026_12_02,
   {
     slug: "citation-ready-content-for-ai-discovery",
     title: "Citation-ready content gives AI discovery a reliable source layer",
