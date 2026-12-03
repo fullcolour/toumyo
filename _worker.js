@@ -739,7 +739,25 @@ const DAILY_ARTICLE_2026_12_02 = {
   ].join("\n\n"),
 };
 
+const DAILY_ARTICLE_2026_12_03 = {
+  slug: "b2b-content-brief-from-sales-questions",
+  title: "How to Turn Sales Questions Into B2B Content Briefs",
+  excerpt: "A practical method for turning recurring buyer questions into focused briefs with a clear audience, credible evidence, and a useful next step.",
+  category: "B2B Content Operations",
+  published_at: dayStamp("2026-12-03"),
+  updated_at: dayStamp("2026-12-03"),
+  body: [
+    "A sales-question content brief turns a real buyer question into instructions an editor can act on. It states who is asking, what decision they face, what evidence the answer needs, and what the reader can do next. Start with one decision: a brief that tries to serve everyone usually answers no one well.",
+    "Collect questions from recent calls, inquiry forms, and support conversations. Keep the wording close to how buyers ask, but remove names and account details. Group questions by the decision behind them. For example, questions about how long a redesign takes and what the client must prepare may both point to the same decision: whether the team can handle a redesign this quarter.",
+    "Prioritize the question that can change a decision. Look at how often it comes up, whether an existing page already answers it, and whether you can answer it with evidence. A question that comes up less often but repeatedly blocks approval may be worth addressing before a more popular introductory topic.",
+    "Specify the evidence before assigning the draft. For a website redesign timeline, ask the project lead for a representative sequence of milestones and the dependencies that can shift them. Separate what the agency controls from what the client must provide. If you cannot support a universal time estimate, explain the conditions instead of inventing a range.",
+    "Choose the smallest format that answers the question. Add a section to an existing service page if the answer is short. Use a standalone guide if the buyer needs to compare options or share a decision with colleagues. A short video can illustrate one difficult step and point back to the written guide for details.",
+    "Give the brief five fields: buyer question, decision, direct answer, evidence and reviewer, and next step. For the redesign example, the next step could be a readiness checklist rather than a sales form. Publish the answer where the buyer is already looking, then ask the sales team whether it helped resolve the question in later conversations. That feedback is more useful than treating page views alone as proof that the brief worked.",
+  ].join("\n\n"),
+};
+
 const SITE_ARTICLES = [
+  DAILY_ARTICLE_2026_12_03,
   DAILY_ARTICLE_2026_12_02,
   {
     slug: "corporate-website-checklist",
@@ -4344,6 +4362,7 @@ const SHOP = {
 };
 
 const MEDIA_ARTICLES = [
+  DAILY_ARTICLE_2026_12_03,
   DAILY_ARTICLE_2026_12_02,
   {
     slug: "citation-ready-content-for-ai-discovery",
